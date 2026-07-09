@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xl: 69rem;
+  --font-antarctican: 'Antarctican Mono', monospace;
+}
+
+@font-face {
+  font-family: 'Antarctican Mono';
+  src: local('Antarctican Mono Book'), local('Antarctican-Mono-Book'),
+    url('/fonts/AntarcticanMono-Book.woff2') format('woff2'),
+    url('/fonts/AntarcticanMono-Book.woff') format('woff'),
+    url('/fonts/AntarcticanMono-Book.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Antarctican Mono', monospace;
+}
+
+::selection {
+  background-color: #c9c8c8;
+}
+
+.bg-custom {
+  background-color: rgb(223, 216, 206);
+}
+
+.splide__slide img {
+  width: 100%;
+  height: auto;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+.mySlides {
+  display: none;
+}
+
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 30%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {
+    opacity: .4
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+.placeholderFont {
+  font-size: 0.75rem;
+  font-weight: normal;
+}
+
+input[type="radio"] {
+  transform: scale(1.35);
+  accent-color: black;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#mobile-menu {
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+#mobile-menu.menu-open {
+  transform: translateX(0);
+  opacity: 1;
+}

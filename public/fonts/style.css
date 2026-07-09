@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Antarctican Mono';
+    src: local('Antarctican Mono Book'), local('Antarctican-Mono-Book'),
+        url('AntarcticanMono-Book.woff2') format('woff2'),
+        url('AntarcticanMono-Book.woff') format('woff'),
+        url('AntarcticanMono-Book.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
