@@ -76,7 +76,7 @@ export default function BestSellers() {
     <>
       <div id="section" className="square fade-in mt-20 p-4 pr-0 max-w-fit mx-auto lg:mx-8 reveal">
         <div className="flex">
-          <h2 className="font-[500] text-2xl mb-4">BESTSELLERS</h2>
+          <h2 className="font-[500] text-2xl mb-4">BESTSELLERS<span className="inline-block w-7 h-[2px] bg-black ml-2 align-middle" aria-hidden="true" /></h2>
           <p className="text-center cursor-pointer text-[0.8rem] border-2 border-black rounded-4xl w-30 pt-1 max-lg:hidden ml-auto mr-5 mb-4 hover:outline-[1px] hover:outline-black transition-none">
             View all
           </p>

@@ -81,7 +81,7 @@ export default function Newsletter() {
         <div className="bg-[#7c664e] h-full w-full absolute opacity-50" />
         <img src="/images/ourFabricsBgImage.webp" alt="" className="w-full h-full object-cover" />
         <div className="absolute bottom-[50%] translate-y-[50%] mx-7 lg:mx-10">
-          <h2 className="text-2xl text-white font-normal">OUR FABRICS</h2>
+          <h2 className="text-2xl text-white font-normal">OUR FABRICS<span className="inline-block w-7 h-[2px] bg-white ml-2 align-middle" aria-hidden="true" /></h2>
           <p className="text-[0.85rem] text-[#d6d0ce] mt-3 font-normal md:w-[80%] lg:w-[65%] leading-3.5">
             All of our garments are manufactured in Toronto, Canada. We are uniquely able to mill and dye our own fabrics to the highest quality specifications required for each garment in the collection.
           </p>
