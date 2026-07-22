@@ -45,10 +45,10 @@ export default function HeroCarousel() {
               <img src="/images/bgImage2.png" className="min-h-100 object-cover" alt="" />
             </li>
             <li className="splide__slide min-h-100">
-              <img src="/images/bgImage3.png" className="min-h-100 object-cover" alt="" />
+              <img src="/images/bgImage3.webp" className="min-h-100 object-cover" alt="" />
             </li>
             <li className="splide__slide min-h-100">
-              <img src="/images/bgImage4.png" className="min-h-100 object-cover" alt="" />
+              <img src="/images/bgImage4.webp" className="min-h-100 object-cover" alt="" />
             </li>
           </ul>
         </div>

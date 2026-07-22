@@ -79,7 +79,7 @@ export default function Newsletter() {
       {/* Image with Shade portion */}
       <div id="section5" className="mt-15 relative h-70 md:h-90 lg:h-120">
         <div className="bg-[#7c664e] h-full w-full absolute opacity-50" />
-        <img src="/images/ourFabricsBgImage.png" alt="" className="w-full h-full object-cover" />
+        <img src="/images/ourFabricsBgImage.webp" alt="" className="w-full h-full object-cover" />
         <div className="absolute bottom-[50%] translate-y-[50%] mx-7 lg:mx-10">
           <h2 className="text-2xl text-white font-normal">OUR FABRICS</h2>
           <p className="text-[0.85rem] text-[#d6d0ce] mt-3 font-normal md:w-[80%] lg:w-[65%] leading-3.5">
