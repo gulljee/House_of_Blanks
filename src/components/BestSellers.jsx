@@ -6,10 +6,23 @@ const SizeOverlay = () => (
   </div>
 );
 
-const ProductCard = ({ img, title, subtitle, originalPrice, salePrice, colors }) => (
+const ProductCard = ({ img, hoverImg, title, subtitle, originalPrice, salePrice, colors }) => (
   <figure className="group relative max-w-[70%] h-auto cursor-pointer">
-    <div className="relative">
-      <img src={img} alt="" className="bg-gray-300" />
+    <div className="relative overflow-hidden bg-gray-300">
+      {/* Base Image */}
+      <img
+        src={img}
+        alt=""
+        className="w-full h-auto object-cover transition-all duration-500 ease-in-out group-hover:opacity-0 group-hover:scale-105"
+      />
+      {/* Hover Image */}
+      {hoverImg && (
+        <img
+          src={hoverImg}
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-500 ease-in-out group-hover:opacity-100 group-hover:scale-105"
+        />
+      )}
       {originalPrice && (
         <div className="bg-[#7c644c] px-4 py-2 rounded-full z-10 absolute bottom-4 right-4 text-white text-[0.65rem] font-medium uppercase tracking-wide group-hover:opacity-0 transition-opacity duration-300">
           <p>BUY 3 - SAVE 10%</p>
@@ -26,11 +39,15 @@ const ProductCard = ({ img, title, subtitle, originalPrice, salePrice, colors })
         {originalPrice && <s>{originalPrice}</s>}
         <span>{salePrice}</span>
       </p>
-      <div className="flex gap-x-2">
+      <div className="flex gap-x-[6px] items-center mt-2">
         {colors.map((color, i) => (
-          <div key={i} className={`${color} h-4 w-4 mt-2`} />
+          <div
+            key={i}
+            className="h-4 w-4 border border-black/10"
+            style={{ backgroundColor: color }}
+          />
         ))}
-        <div className="text-3xl -translate-y-1">+</div>
+        <div className="text-2xl text-black font-light ml-1 -translate-y-[2px]">+</div>
       </div>
     </figcaption>
   </figure>
@@ -39,36 +56,40 @@ const ProductCard = ({ img, title, subtitle, originalPrice, salePrice, colors })
 export default function BestSellers() {
   const products = [
     {
-      img: '/images/blackShirt.png',
-      title: '1016 OVERSIZED BOXY T-SHIRT',
-      subtitle: '275 GSM JERSEY',
-      originalPrice: '$35',
-      salePrice: '$32',
-      colors: ['bg-black', 'bg-[#31343e]', 'bg-[#adada8]', 'bg-[#e4d4cc]', 'bg-white', 'bg-[#c5c5c4]'],
+      img: '/images/fleeceJersey2.jpg',
+      hoverImg: '/images/fleeceJerseyHover2.jpg',
+      title: '3016 COTTON PULLOVER',
+      subtitle: '400 GSM FLEECE',
+      originalPrice: '$135',
+      salePrice: '$120',
+      colors: ['#2E3235', '#9B8D7F', '#c7c01c', '#B5BBB9', '#3C3548', '#EEEFEE', '#315869'],
     },
     {
-      img: '/images/whiteShirt.jpg',
-      title: '1016 OVERSIZED BOXY T-SHIRT',
-      subtitle: '275 GSM JERSEY',
-      originalPrice: '$35',
-      salePrice: '$32',
-      colors: ['bg-black', 'bg-[#31343e]', 'bg-[#adada8]', 'bg-[#e4d4cc]', 'bg-white', 'bg-[#c5c5c4]'],
+      img: '/images/fleeceJersey4.jpg',
+      hoverImg: '/images/fleeceJerseyHover4.jpg',
+      title: '3016 COTTON PULLOVER',
+      subtitle: '400 GSM FLEECE',
+      originalPrice: '$135',
+      salePrice: '$120',
+      colors: ['#3C3548', '#9B8D7F', '#c7c01c', '#B5BBB9', '#EEEFEE', '#315869', '#A5A22D'],
     },
     {
-      img: '/images/whiteShirt.jpg',
-      title: '1016 OVERSIZED BOXY T-SHIRT',
-      subtitle: '275 GSM JERSEY',
-      originalPrice: '$35',
-      salePrice: '$32',
-      colors: ['bg-black', 'bg-[#31343e]', 'bg-[#adada8]', 'bg-[#e4d4cc]', 'bg-[#c5c5c4]'],
+      img: '/images/fleeceJersey.jpg',
+      hoverImg: '/images/fleeceJerseyHover.jpg',
+      title: '3016 COTTON PULLOVER',
+      subtitle: '400 GSM FLEECE',
+      originalPrice: '$135',
+      salePrice: '$120',
+      colors: ['#2E3235', '#c7c01c', '#3C3548', '#EEEFEE', '#315869', '#A5A22D', '#B5BBB9'],
     },
     {
-      img: '/images/greyShirt.jpg',
-      title: '1016 OVERSIZED BOXY T-SHIRT',
-      subtitle: '275 GSM JERSEY',
-      originalPrice: '$35',
-      salePrice: '$32',
-      colors: ['bg-black', 'bg-[#adada8]', 'bg-[#e4d4cc]', 'bg-white'],
+      img: '/images/fleeceJersey3.jpg',
+      hoverImg: '/images/fleeceJerseyHover3.jpg',
+      title: '3016 COTTON PULLOVER',
+      subtitle: '400 GSM FLEECE',
+      originalPrice: '$135',
+      salePrice: '$120',
+      colors: ['#9B8D7F', '#c7c01c', '#3C3548', '#EEEFEE', '#315869', '#2E3235'],
     },
   ];
 
@@ -76,7 +97,7 @@ export default function BestSellers() {
     <>
       <div id="section" className="square fade-in mt-20 p-4 pr-0 max-w-fit mx-auto lg:mx-8 reveal">
         <div className="flex">
-          <h2 className="font-[500] text-2xl mb-4">BESTSELLERS<span className="inline-block w-7 h-[2px] bg-black ml-2 align-middle translate-y-[3px]" aria-hidden="true" /></h2>
+          <h2 className="font-[500] text-2xl mb-4">BESTSELLERS<span className="inline-block w-7 h-[1px] bg-black ml-2 align-middle translate-y-[7px]" aria-hidden="true" /></h2>
           <p className="text-center cursor-pointer text-[0.8rem] border-2 border-black rounded-4xl w-30 pt-1 max-lg:hidden ml-auto mr-5 mb-4 hover:outline-[1px] hover:outline-black transition-none">
             View all
           </p>

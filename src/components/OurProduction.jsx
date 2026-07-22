@@ -32,7 +32,7 @@ export default function OurProduction() {
 
   return (
     <div id="section2" className="mt-15 bg-[#dfd8ce] py-4 pt-12 reveal">
-      <h2 className="font-[500] text-2xl ml-4 lg:ml-11 mb-4">OUR PRODUCTION<span className="inline-block w-7 h-[2px] bg-black ml-2 align-middle translate-y-[3px]" aria-hidden="true" /></h2>
+      <h2 className="font-[500] text-2xl ml-4 lg:ml-11 mb-4">OUR PRODUCTION<span className="inline-block w-7 h-[1px] bg-black ml-2 align-middle translate-y-[7px]" aria-hidden="true" /></h2>
 
       {/* Slideshow for mobile/tablet */}
       <div className="slideshow-container lg:hidden">
